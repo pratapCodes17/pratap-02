@@ -1,0 +1,118 @@
+  
+        * {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .logo img {
+            height: 44px;
+            width: 95px;
+        }
+
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            border: 1px solid #c5c5c5;
+            background-color: #e3dfdf;
+            border-radius: 2px;
+        }
+
+
+        .right ul {
+            display: flex;
+            gap: 23px;
+        }
+
+
+        li {
+            list-style-type: none;
+
+        }
+
+        .heading {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            justify-self: center;
+        }
+
+        .para {
+            color: #968c8c;
+            justify-self: center;
+
+        }
+
+        .box {
+            background-color: #ffd149;
+            /* border: 1px solid; */
+            width: fit-content;
+            padding: 10px;
+            border-radius: 7px;
+            justify-self: center;
+        }
+
+
+        .main {
+            color: #c5c5c5;
+            justify-self: center;
+            margin-bottom: 78px;
+            margin-top: 55px;
+        }
+
+
+        .center {
+            display: grid;
+            align-items: center;
+            justify-content: center;
+        }
+
+
+        .main-flex {
+
+            display: grid;
+            grid-template-columns: 213px 213px 213px;
+            grid-template-rows: 160px 160px 160px;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+
+        }
+
+        .language {
+            /* width: fit-content;
+            height: fit-content; */
+            /* padding: 54px; */
+            height: 160px;
+            width: 213px;
+            display: grid;
+            justify-content: space-around;
+            align-items: center;
+            background-color: #e3dfdf;
+            border-radius: 9px;
+        }
+
+
+        .download {
+            background-color: #ffd149;
+            border-radius: 7px;
+            height: 26px;
+            width: 141px;
+            display: grid;
+            justify-content: center;
+            align-items: center;
+        }
+
+
+
+        .lang {
+            justify-self: center;
+        }
+
+
+        @media screen and (max-width:500px) {
+            .main-flex {
+                grid-template-columns: 213px;
+            }
+        }
+   
